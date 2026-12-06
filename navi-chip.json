@@ -1,0 +1,14 @@
+{
+  "format": "navi-chip/1",
+  "name": "Gate Chip",
+  "description": "A chip made in the gate, inside the Studio editor.",
+  "version": "0.1.0",
+  "entry": "root.py",
+  "files": [
+    "root.py"
+  ],
+  "output": "",
+  "glyph": "",
+  "icon": [],
+  "generatedBy": "Apex \u2014 Chip Studio chip export"
+}
